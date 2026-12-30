@@ -1,4 +1,8 @@
 import { AsciiPortrait } from "./Components/AsciiPortrait";
+import Edi1 from "../public/edika.png";
+import Edi2 from "../public/edi2.webp";
+import Edi3 from "../public/edi3.webp";
+import Edi4 from "../public/edi4.webp";
 
 export default function App() {
   return (
@@ -11,10 +15,10 @@ export default function App() {
         padding: "40px",
       }}
     >
-      <AsciiPortrait imageSrc="/edika.png" width={100} caption="Эдиеха" />
-      <AsciiPortrait imageSrc="/edi2.webp" width={100} caption="Эдиеха" />
-      <AsciiPortrait imageSrc="/edi3.webp" width={100} caption="Эдиеха" />
-      <AsciiPortrait imageSrc="/edi4.webp" width={100} caption="Эдиеха" />
+      <AsciiPortrait imageSrc={Edi1} width={100} caption="Эдиеха" />
+      <AsciiPortrait imageSrc={Edi2} width={100} caption="Эдиеха" />
+      <AsciiPortrait imageSrc={Edi3} width={100} caption="Эдиеха" />
+      <AsciiPortrait imageSrc={Edi4} width={100} caption="Эдиеха" />
     </div>
   );
 }

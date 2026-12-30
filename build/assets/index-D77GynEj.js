@@ -14337,10 +14337,26 @@ _.createRoot(document.getElementById(`root`)).render(
           padding: `40px`,
         },
         children: [
-          y.jsx(ee, { imageSrc: `./edika.png`, width: 100, caption: `Эдиеха` }),
-          y.jsx(ee, { imageSrc: `./edi2.webp`, width: 100, caption: `Эдиеха` }),
-          y.jsx(ee, { imageSrc: `./edi3.webp`, width: 100, caption: `Эдиеха` }),
-          y.jsx(ee, { imageSrc: `./edi4.webp`, width: 100, caption: `Эдиеха` }),
+          y.jsx(ee, {
+            imageSrc: `./assets/edika-Ds0KC_On.png`,
+            width: 100,
+            caption: `Эдиеха`,
+          }),
+          y.jsx(ee, {
+            imageSrc: `./assets/edi2-VQ7QHMnt.webp`,
+            width: 100,
+            caption: `Эдиеха`,
+          }),
+          y.jsx(ee, {
+            imageSrc: `./assets/edi3-Drtw8YfY.webp`,
+            width: 100,
+            caption: `Эдиеха`,
+          }),
+          y.jsx(ee, {
+            imageSrc: `./assets/edi4-DQylRQ-8.webp`,
+            width: 100,
+            caption: `Эдиеха`,
+          }),
         ],
       });
     }, {}),
